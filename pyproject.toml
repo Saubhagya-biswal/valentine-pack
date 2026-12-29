@@ -1,0 +1,25 @@
+[project]
+name = "mission-valentine"
+version = "0.1.0"
+description = "Mission Valentine - printable friendship puzzle card generator"
+requires-python = ">=3.10"
+dependencies = [
+  "google-genai>=1.40",
+  "python-dotenv>=1.0",
+  "Pillow>=10.3",
+  "reportlab>=4.2",
+  "PyMuPDF>=1.24",
+  "numpy>=1.26",
+  "tenacity>=8.2",
+  "pdfrw>=0.4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

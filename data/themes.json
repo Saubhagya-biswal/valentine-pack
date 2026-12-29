@@ -1,0 +1,163 @@
+{
+  "brand": {
+    "navy": "#101C3F",
+    "white": "#FFFFFF",
+    "cream": "#FFFCF3",
+    "rainbow": [
+      "#FF2D3F",
+      "#FF8A00",
+      "#FFCC00",
+      "#00B96B",
+      "#1473FF",
+      "#7B3FF2"
+    ],
+    "picture_boost": {
+      "color": 1.22,
+      "contrast": 1.1
+    }
+  },
+  "jungle": {
+    "bg": [
+      "#FFD400",
+      "#FFAE00"
+    ],
+    "ray": "#FFE94D",
+    "letters": [
+      "#FF2D3F",
+      "#FF7A00",
+      "#00A35C",
+      "#1463F3",
+      "#7B3FF2"
+    ],
+    "pill": "#F5391F",
+    "pill_text": "#FFFFFF"
+  },
+  "space": {
+    "bg": [
+      "#4312C9",
+      "#0E4BEA"
+    ],
+    "ray": "#5F2FF0",
+    "letters": [
+      "#FFD000",
+      "#FF8F0F",
+      "#2DF5A0",
+      "#3FC4FF",
+      "#FF74AE"
+    ],
+    "pill": "#FFC800",
+    "pill_text": "#101C3F"
+  },
+  "pizza": {
+    "bg": [
+      "#F93A1D",
+      "#FF7A00"
+    ],
+    "ray": "#FF6038",
+    "letters": [
+      "#FFFFFF",
+      "#FFE02E",
+      "#FFFFFF",
+      "#8CFFC9",
+      "#FFFFFF"
+    ],
+    "pill": "#5E22F0",
+    "pill_text": "#FFFFFF"
+  },
+  "ocean": {
+    "bg": [
+      "#00B9E8",
+      "#0A5BE0"
+    ],
+    "ray": "#1FD3F7",
+    "letters": [
+      "#FFFFFF",
+      "#FFE02E",
+      "#FFA433",
+      "#7DFFC0",
+      "#FFA3C4"
+    ],
+    "pill": "#F5391F",
+    "pill_text": "#FFFFFF"
+  },
+  "detective": {
+    "bg": [
+      "#00B87A",
+      "#008F66"
+    ],
+    "ray": "#1FD497",
+    "letters": [
+      "#FFE02E",
+      "#FFFFFF",
+      "#FFB21F",
+      "#FFFFFF",
+      "#FFE02E"
+    ],
+    "pill": "#FFC800",
+    "pill_text": "#101C3F"
+  },
+  "sunset": {
+    "bg": [
+      "#FF3D6E",
+      "#FF8A00"
+    ],
+    "ray": "#FF6A7E",
+    "letters": [
+      "#FFFFFF",
+      "#FFE02E",
+      "#FFFFFF",
+      "#8CFFC9",
+      "#FFE02E"
+    ],
+    "pill": "#1463F3",
+    "pill_text": "#FFFFFF"
+  },
+  "grape": {
+    "bg": [
+      "#A020E8",
+      "#E0218A"
+    ],
+    "ray": "#BC48F2",
+    "letters": [
+      "#FFE02E",
+      "#FFFFFF",
+      "#5FF5FF",
+      "#FFB35C",
+      "#9DFFB8"
+    ],
+    "pill": "#FFC800",
+    "pill_text": "#101C3F"
+  },
+  "lime": {
+    "bg": [
+      "#A6E60A",
+      "#4FC21A"
+    ],
+    "ray": "#C4F53A",
+    "letters": [
+      "#FF2D3F",
+      "#7B3FF2",
+      "#1463F3",
+      "#FF7A00",
+      "#D6148A"
+    ],
+    "pill": "#7B3FF2",
+    "pill_text": "#FFFFFF"
+  },
+  "berry": {
+    "bg": [
+      "#FF4FA3",
+      "#B01CE0"
+    ],
+    "ray": "#FF79BC",
+    "letters": [
+      "#FFFFFF",
+      "#FFE02E",
+      "#7DF9FF",
+      "#FFFFFF",
+      "#B8FF8C"
+    ],
+    "pill": "#0E4BEA",
+    "pill_text": "#FFFFFF"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "error_count": 0,
+  "cards_using_stand_in_art": [],
+  "not_checked_automatically": [
+    "Printing on a real printer",
+    "How attractive the pictures are",
+    "Whether a Gemini scene already contains star shapes (look by eye)"
+  ],
+  "cards": {
+    "01": {
+      "puzzle": [],
+      "layout": [],
+      "picture": [],
+      "png": []
+    },
+    "07": {
+      "puzzle": [],
+      "layout": [],
+      "picture": [],
+      "png": []
+    },
+    "13": {
+      "puzzle": [],
+      "layout": [],
+      "picture": [],
+      "png": []
+    },
+    "22": {
+      "puzzle": [],
+      "layout": [],
+      "picture": [],
+      "png": []
+    },
+    "27": {
+      "puzzle": [],
+      "layout": [],
+      "picture": [],
+      "png": []
+    }
+  },
+  "files": {
+    "Mission_Valentine_Demo_US_Letter.pdf": [],
+    "Mission_Valentine_Demo_A4.pdf": [],
+    "Mission_Valentine_5_Card_Preview.pdf": [],
+    "Mission_Valentine_Demo_Answers.pdf": [],
+    "Mission_Valentine_Contact_Sheet.png": []
+  },
+  "collection": [],
+  "margins": []
+}

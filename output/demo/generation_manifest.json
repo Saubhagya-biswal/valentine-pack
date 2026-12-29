@@ -1,0 +1,1265 @@
+{
+  "product": "Mission Valentine - 5 card demo",
+  "assets": [
+    {
+      "asset_id": "illustration_01",
+      "card_id": "01",
+      "source": "gemini",
+      "status": "generated",
+      "output_path": "assets/generated/card_01_0aae27a3bebf.png",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "0aae27a3bebf",
+      "reason": null,
+      "updated": "2026-12-28T11:58:45+00:00",
+      "attempts": 1,
+      "gemini_output": "assets/generated/card_01_0aae27a3bebf.png",
+      "usage": {
+        "initial_input_tokens": 285,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 285
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 285,
+        "total_output_tokens": 2105,
+        "total_thought_tokens": 891,
+        "total_tokens": 3281,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null
+    },
+    {
+      "asset_id": "illustration_02",
+      "card_id": "02",
+      "attempts": 1,
+      "updated": "2026-12-28T12:12:18+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "fe1cce32d032",
+      "output_path": "assets/generated/card_02_fe1cce32d032.png",
+      "gemini_output": "assets/generated/card_02_fe1cce32d032.png",
+      "usage": {
+        "initial_input_tokens": 291,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 291
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 291,
+        "total_output_tokens": 2068,
+        "total_thought_tokens": 729,
+        "total_tokens": 3088,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_03",
+      "card_id": "03",
+      "attempts": 1,
+      "updated": "2026-12-28T12:12:43+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "933f23459d6d",
+      "output_path": "assets/generated/card_03_933f23459d6d.png",
+      "gemini_output": "assets/generated/card_03_933f23459d6d.png",
+      "usage": {
+        "initial_input_tokens": 281,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 281
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 281,
+        "total_output_tokens": 2085,
+        "total_thought_tokens": 842,
+        "total_tokens": 3208,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_04",
+      "card_id": "04",
+      "attempts": 1,
+      "updated": "2026-12-28T12:13:06+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "49753e3e7885",
+      "output_path": "assets/generated/card_04_49753e3e7885.png",
+      "gemini_output": "assets/generated/card_04_49753e3e7885.png",
+      "usage": {
+        "initial_input_tokens": 274,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 274
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 274,
+        "total_output_tokens": 2032,
+        "total_thought_tokens": 993,
+        "total_tokens": 3299,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_05",
+      "card_id": "05",
+      "attempts": 1,
+      "updated": "2026-12-28T12:13:28+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "45bb8a84443b",
+      "output_path": "assets/generated/card_05_45bb8a84443b.png",
+      "gemini_output": "assets/generated/card_05_45bb8a84443b.png",
+      "usage": {
+        "initial_input_tokens": 291,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 291
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 291,
+        "total_output_tokens": 2106,
+        "total_thought_tokens": 887,
+        "total_tokens": 3284,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_06",
+      "card_id": "06",
+      "attempts": 1,
+      "updated": "2026-12-28T12:13:48+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "dbad38b63872",
+      "output_path": "assets/generated/card_06_dbad38b63872.png",
+      "gemini_output": "assets/generated/card_06_dbad38b63872.png",
+      "usage": {
+        "initial_input_tokens": 299,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 299
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 299,
+        "total_output_tokens": 2125,
+        "total_thought_tokens": 353,
+        "total_tokens": 2777,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_07",
+      "card_id": "07",
+      "source": "gemini",
+      "status": "generated",
+      "output_path": "assets/generated/card_07_fc415d5e79a3.png",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "fc415d5e79a3",
+      "reason": null,
+      "updated": "2026-12-28T11:59:12+00:00",
+      "attempts": 1,
+      "gemini_output": "assets/generated/card_07_fc415d5e79a3.png",
+      "usage": {
+        "initial_input_tokens": 295,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 295
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 295,
+        "total_output_tokens": 2062,
+        "total_thought_tokens": 869,
+        "total_tokens": 3226,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null
+    },
+    {
+      "asset_id": "illustration_08",
+      "card_id": "08",
+      "attempts": 2,
+      "updated": "2026-12-28T12:38:52+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "ff81f8710d06",
+      "output_path": "assets/generated/card_08_ff81f8710d06_v2.png",
+      "gemini_output": "assets/generated/card_08_ff81f8710d06_v2.png",
+      "usage": {
+        "initial_input_tokens": 297,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 297
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 297,
+        "total_output_tokens": 2421,
+        "total_thought_tokens": 634,
+        "total_tokens": 3352,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_09",
+      "card_id": "09",
+      "attempts": 2,
+      "updated": "2026-12-28T12:39:20+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "a5d3abac75a6",
+      "output_path": "assets/generated/card_09_a5d3abac75a6_v2.png",
+      "gemini_output": "assets/generated/card_09_a5d3abac75a6_v2.png",
+      "usage": {
+        "initial_input_tokens": 339,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 339
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 339,
+        "total_output_tokens": 2118,
+        "total_thought_tokens": 1002,
+        "total_tokens": 3459,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_10",
+      "card_id": "10",
+      "attempts": 1,
+      "updated": "2026-12-28T12:15:09+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "8b0dcfaf9824",
+      "output_path": "assets/generated/card_10_8b0dcfaf9824.png",
+      "gemini_output": "assets/generated/card_10_8b0dcfaf9824.png",
+      "usage": {
+        "initial_input_tokens": 283,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 283
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 283,
+        "total_output_tokens": 2088,
+        "total_thought_tokens": 1267,
+        "total_tokens": 3638,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_11",
+      "card_id": "11",
+      "attempts": 1,
+      "updated": "2026-12-28T12:15:32+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "a05294a86d8a",
+      "output_path": "assets/generated/card_11_a05294a86d8a.png",
+      "gemini_output": "assets/generated/card_11_a05294a86d8a.png",
+      "usage": {
+        "initial_input_tokens": 288,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 288
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 288,
+        "total_output_tokens": 2037,
+        "total_thought_tokens": 1156,
+        "total_tokens": 3481,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_12",
+      "card_id": "12",
+      "attempts": 2,
+      "updated": "2026-12-28T12:39:40+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "b8e5effc68fd",
+      "output_path": "assets/generated/card_12_b8e5effc68fd_v2.png",
+      "gemini_output": "assets/generated/card_12_b8e5effc68fd_v2.png",
+      "usage": {
+        "initial_input_tokens": 304,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 304
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 304,
+        "total_output_tokens": 2072,
+        "total_thought_tokens": 425,
+        "total_tokens": 2801,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_13",
+      "card_id": "13",
+      "source": "gemini",
+      "status": "generated",
+      "output_path": "assets/generated/card_13_61b5b02bea44.png",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "61b5b02bea44",
+      "reason": null,
+      "updated": "2026-12-28T11:59:34+00:00",
+      "attempts": 1,
+      "gemini_output": "assets/generated/card_13_61b5b02bea44.png",
+      "usage": {
+        "initial_input_tokens": 278,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 278
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 278,
+        "total_output_tokens": 2047,
+        "total_thought_tokens": 699,
+        "total_tokens": 3024,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null
+    },
+    {
+      "asset_id": "illustration_14",
+      "card_id": "14",
+      "attempts": 1,
+      "updated": "2026-12-28T12:16:23+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "f71223ced075",
+      "output_path": "assets/generated/card_14_f71223ced075.png",
+      "gemini_output": "assets/generated/card_14_f71223ced075.png",
+      "usage": {
+        "initial_input_tokens": 285,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 285
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 285,
+        "total_output_tokens": 2054,
+        "total_thought_tokens": 945,
+        "total_tokens": 3284,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_15",
+      "card_id": "15",
+      "attempts": 1,
+      "updated": "2026-12-28T12:16:48+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "b8f2e7501d03",
+      "output_path": "assets/generated/card_15_b8f2e7501d03.png",
+      "gemini_output": "assets/generated/card_15_b8f2e7501d03.png",
+      "usage": {
+        "initial_input_tokens": 274,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 274
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 274,
+        "total_output_tokens": 2138,
+        "total_thought_tokens": 1049,
+        "total_tokens": 3461,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_16",
+      "card_id": "16",
+      "attempts": 1,
+      "updated": "2026-12-28T12:17:22+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "c556ff1db295",
+      "output_path": "assets/generated/card_16_c556ff1db295.png",
+      "gemini_output": "assets/generated/card_16_c556ff1db295.png",
+      "usage": {
+        "initial_input_tokens": 287,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 287
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 287,
+        "total_output_tokens": 2396,
+        "total_thought_tokens": 1229,
+        "total_tokens": 3912,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_17",
+      "card_id": "17",
+      "attempts": 1,
+      "updated": "2026-12-28T12:17:47+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "b9b6e578e663",
+      "output_path": "assets/generated/card_17_b9b6e578e663.png",
+      "gemini_output": "assets/generated/card_17_b9b6e578e663.png",
+      "usage": {
+        "initial_input_tokens": 296,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 296
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 296,
+        "total_output_tokens": 2128,
+        "total_thought_tokens": 1149,
+        "total_tokens": 3573,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_18",
+      "card_id": "18",
+      "attempts": 2,
+      "updated": "2026-12-28T12:40:03+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "dfdc863693ad",
+      "output_path": "assets/generated/card_18_dfdc863693ad_v2.png",
+      "gemini_output": "assets/generated/card_18_dfdc863693ad_v2.png",
+      "usage": {
+        "initial_input_tokens": 315,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 315
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 315,
+        "total_output_tokens": 2104,
+        "total_thought_tokens": 758,
+        "total_tokens": 3177,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_19",
+      "card_id": "19",
+      "attempts": 1,
+      "updated": "2026-12-28T12:18:30+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "c48c3b3923c1",
+      "output_path": "assets/generated/card_19_c48c3b3923c1.png",
+      "gemini_output": "assets/generated/card_19_c48c3b3923c1.png",
+      "usage": {
+        "initial_input_tokens": 272,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 272
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 272,
+        "total_output_tokens": 2039,
+        "total_thought_tokens": 256,
+        "total_tokens": 2567,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_20",
+      "card_id": "20",
+      "attempts": 1,
+      "updated": "2026-12-28T12:18:54+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "f91c08af3c9c",
+      "output_path": "assets/generated/card_20_f91c08af3c9c.png",
+      "gemini_output": "assets/generated/card_20_f91c08af3c9c.png",
+      "usage": {
+        "initial_input_tokens": 272,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 272
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 272,
+        "total_output_tokens": 2075,
+        "total_thought_tokens": 942,
+        "total_tokens": 3289,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_21",
+      "card_id": "21",
+      "attempts": 1,
+      "updated": "2026-12-28T12:19:21+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "92a20e623b2e",
+      "output_path": "assets/generated/card_21_92a20e623b2e.png",
+      "gemini_output": "assets/generated/card_21_92a20e623b2e.png",
+      "usage": {
+        "initial_input_tokens": 287,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 287
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 287,
+        "total_output_tokens": 2082,
+        "total_thought_tokens": 810,
+        "total_tokens": 3179,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_22",
+      "card_id": "22",
+      "source": "gemini",
+      "status": "generated",
+      "output_path": "assets/generated/card_22_9ae9dc254013.png",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "9ae9dc254013",
+      "reason": null,
+      "updated": "2026-12-28T11:59:57+00:00",
+      "attempts": 1,
+      "gemini_output": "assets/generated/card_22_9ae9dc254013.png",
+      "usage": {
+        "initial_input_tokens": 272,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 272
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 272,
+        "total_output_tokens": 2051,
+        "total_thought_tokens": 869,
+        "total_tokens": 3192,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null
+    },
+    {
+      "asset_id": "illustration_23",
+      "card_id": "23",
+      "attempts": 1,
+      "updated": "2026-12-28T12:19:52+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "dfadb0f4ad93",
+      "output_path": "assets/generated/card_23_dfadb0f4ad93.png",
+      "gemini_output": "assets/generated/card_23_dfadb0f4ad93.png",
+      "usage": {
+        "initial_input_tokens": 294,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 294
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 294,
+        "total_output_tokens": 2094,
+        "total_thought_tokens": 1245,
+        "total_tokens": 3633,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_24",
+      "card_id": "24",
+      "attempts": 1,
+      "updated": "2026-12-28T12:20:15+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "0fb58ed91d91",
+      "output_path": "assets/generated/card_24_0fb58ed91d91.png",
+      "gemini_output": "assets/generated/card_24_0fb58ed91d91.png",
+      "usage": {
+        "initial_input_tokens": 273,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 273
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 273,
+        "total_output_tokens": 2045,
+        "total_thought_tokens": 765,
+        "total_tokens": 3083,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_25",
+      "card_id": "25",
+      "attempts": 1,
+      "updated": "2026-12-28T12:20:42+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "9689b8ff491e",
+      "output_path": "assets/generated/card_25_9689b8ff491e.png",
+      "gemini_output": "assets/generated/card_25_9689b8ff491e.png",
+      "usage": {
+        "initial_input_tokens": 310,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 310
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 310,
+        "total_output_tokens": 2121,
+        "total_thought_tokens": 766,
+        "total_tokens": 3197,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_26",
+      "card_id": "26",
+      "attempts": 1,
+      "updated": "2026-12-28T12:21:07+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "e88a42406ef5",
+      "output_path": "assets/generated/card_26_e88a42406ef5.png",
+      "gemini_output": "assets/generated/card_26_e88a42406ef5.png",
+      "usage": {
+        "initial_input_tokens": 292,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 292
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 292,
+        "total_output_tokens": 2131,
+        "total_thought_tokens": 943,
+        "total_tokens": 3366,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_27",
+      "card_id": "27",
+      "source": "gemini",
+      "status": "generated",
+      "output_path": "assets/generated/card_27_cbda299198fa.png",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "cbda299198fa",
+      "reason": null,
+      "updated": "2026-12-28T12:00:22+00:00",
+      "attempts": 1,
+      "gemini_output": "assets/generated/card_27_cbda299198fa.png",
+      "usage": {
+        "initial_input_tokens": 297,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 297
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 297,
+        "total_output_tokens": 2080,
+        "total_thought_tokens": 965,
+        "total_tokens": 3342,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null
+    },
+    {
+      "asset_id": "illustration_28",
+      "card_id": "28",
+      "attempts": 1,
+      "updated": "2026-12-28T12:21:33+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "27c85eef3a49",
+      "output_path": "assets/generated/card_28_27c85eef3a49.png",
+      "gemini_output": "assets/generated/card_28_27c85eef3a49.png",
+      "usage": {
+        "initial_input_tokens": 305,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 305
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 305,
+        "total_output_tokens": 2092,
+        "total_thought_tokens": 1001,
+        "total_tokens": 3398,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_29",
+      "card_id": "29",
+      "attempts": 1,
+      "updated": "2026-12-28T12:21:58+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "f52394a26a8f",
+      "output_path": "assets/generated/card_29_f52394a26a8f.png",
+      "gemini_output": "assets/generated/card_29_f52394a26a8f.png",
+      "usage": {
+        "initial_input_tokens": 297,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 297
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 297,
+        "total_output_tokens": 2078,
+        "total_thought_tokens": 1020,
+        "total_tokens": 3395,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_30",
+      "card_id": "30",
+      "attempts": 1,
+      "updated": "2026-12-28T12:22:24+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "6326773782db",
+      "output_path": "assets/generated/card_30_6326773782db.png",
+      "gemini_output": "assets/generated/card_30_6326773782db.png",
+      "usage": {
+        "initial_input_tokens": 312,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 312
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 312,
+        "total_output_tokens": 2119,
+        "total_thought_tokens": 973,
+        "total_tokens": 3404,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_31",
+      "card_id": "31",
+      "attempts": 1,
+      "updated": "2026-12-28T12:22:47+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "396d79155126",
+      "output_path": "assets/generated/card_31_396d79155126.png",
+      "gemini_output": "assets/generated/card_31_396d79155126.png",
+      "usage": {
+        "initial_input_tokens": 283,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 283
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 283,
+        "total_output_tokens": 2010,
+        "total_thought_tokens": 886,
+        "total_tokens": 3179,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_32",
+      "card_id": "32",
+      "attempts": 1,
+      "updated": "2026-12-28T12:23:10+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "f02786510681",
+      "output_path": "assets/generated/card_32_f02786510681.png",
+      "gemini_output": "assets/generated/card_32_f02786510681.png",
+      "usage": {
+        "initial_input_tokens": 286,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 286
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 286,
+        "total_output_tokens": 2019,
+        "total_thought_tokens": 832,
+        "total_tokens": 3137,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_33",
+      "card_id": "33",
+      "attempts": 1,
+      "updated": "2026-12-28T12:23:35+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "5d029acedc96",
+      "output_path": "assets/generated/card_33_5d029acedc96.png",
+      "gemini_output": "assets/generated/card_33_5d029acedc96.png",
+      "usage": {
+        "initial_input_tokens": 278,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 278
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 278,
+        "total_output_tokens": 2080,
+        "total_thought_tokens": 789,
+        "total_tokens": 3147,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_34",
+      "card_id": "34",
+      "attempts": 1,
+      "updated": "2026-12-28T12:24:06+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "9a87cf353a85",
+      "output_path": "assets/generated/card_34_9a87cf353a85.png",
+      "gemini_output": "assets/generated/card_34_9a87cf353a85.png",
+      "usage": {
+        "initial_input_tokens": 290,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 290
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 290,
+        "total_output_tokens": 2378,
+        "total_thought_tokens": 905,
+        "total_tokens": 3573,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_35",
+      "card_id": "35",
+      "attempts": 1,
+      "updated": "2026-12-28T12:24:30+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "65114b80158b",
+      "output_path": "assets/generated/card_35_65114b80158b.png",
+      "gemini_output": "assets/generated/card_35_65114b80158b.png",
+      "usage": {
+        "initial_input_tokens": 281,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 281
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 281,
+        "total_output_tokens": 2008,
+        "total_thought_tokens": 1261,
+        "total_tokens": 3550,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    },
+    {
+      "asset_id": "illustration_36",
+      "card_id": "36",
+      "attempts": 1,
+      "updated": "2026-12-28T12:24:55+00:00",
+      "source": "gemini",
+      "status": "generated",
+      "model": "gemini-nano-banana-2.1",
+      "prompt_hash": "aae3d7685919",
+      "output_path": "assets/generated/card_36_aae3d7685919.png",
+      "gemini_output": "assets/generated/card_36_aae3d7685919.png",
+      "usage": {
+        "initial_input_tokens": 294,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 294
+          }
+        ],
+        "output_tokens_by_modality": [
+          {
+            "modality": "image",
+            "tokens": 1680
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_input_tokens": 294,
+        "total_output_tokens": 2058,
+        "total_thought_tokens": 885,
+        "total_tokens": 3237,
+        "total_tool_use_tokens": 0
+      },
+      "last_error": null,
+      "reason": null
+    }
+  ]
+}

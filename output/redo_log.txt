@@ -1,0 +1,53 @@
+Pictures still needed: 0   Model: gemini-nano-banana-2.1 (2K)
+Estimated cost: 0.0 USD   Limits: 45 pictures, 2.50 USD
+Already used:   36 pictures, about 1.9944 USD
+  [1/36] card 01: using saved picture (free)
+  [2/36] card 02: using saved picture (free)
+  [3/36] card 03: using saved picture (free)
+  [4/36] card 04: using saved picture (free)
+  [5/36] card 05: using saved picture (free)
+  [6/36] card 06: using saved picture (free)
+  [7/36] card 07: using saved picture (free)
+  [8/36] card 08: using saved picture (free)
+      prompt or model changed since then; use --card 8 --regenerate-art for a new one
+  [9/36] card 09: using saved picture (free)
+      prompt or model changed since then; use --card 9 --regenerate-art for a new one
+  [10/36] card 10: using saved picture (free)
+  [11/36] card 11: using saved picture (free)
+  [12/36] card 12: using saved picture (free)
+      prompt or model changed since then; use --card 12 --regenerate-art for a new one
+  [13/36] card 13: using saved picture (free)
+  [14/36] card 14: using saved picture (free)
+  [15/36] card 15: using saved picture (free)
+  [16/36] card 16: using saved picture (free)
+  [17/36] card 17: using saved picture (free)
+  [18/36] card 18: using saved picture (free)
+      prompt or model changed since then; use --card 18 --regenerate-art for a new one
+  [19/36] card 19: using saved picture (free)
+  [20/36] card 20: using saved picture (free)
+  [21/36] card 21: using saved picture (free)
+  [22/36] card 22: using saved picture (free)
+  [23/36] card 23: using saved picture (free)
+  [24/36] card 24: using saved picture (free)
+  [25/36] card 25: using saved picture (free)
+  [26/36] card 26: using saved picture (free)
+  [27/36] card 27: using saved picture (free)
+  [28/36] card 28: using saved picture (free)
+  [29/36] card 29: using saved picture (free)
+  [30/36] card 30: using saved picture (free)
+  [31/36] card 31: using saved picture (free)
+  [32/36] card 32: using saved picture (free)
+  [33/36] card 33: using saved picture (free)
+  [34/36] card 34: using saved picture (free)
+  [35/36] card 35: using saved picture (free)
+  [36/36] card 36: using saved picture (free)
+  [1/4] card 08: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_08_ff81f8710d06_v2.png
+  [2/4] card 09: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_09_a5d3abac75a6_v2.png
+  [3/4] card 12: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_12_b8e5effc68fd_v2.png
+  [4/4] card 18: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_18_dfdc863693ad_v2.png
+Pictures ready: 36 of 36
+FINISHED

@@ -1,0 +1,18 @@
+{
+  "image_model": "gemini-nano-banana-2.1",
+  "image_size": "2K",
+  "images_still_needed": 0,
+  "price_per_image_usd": 0.0554,
+  "price_note": "Google pricing page, read 2026-12-28, plus a small margin for prompt tokens",
+  "estimated_cost_usd": 0.0,
+  "worst_case_if_every_try_was_billed_usd": 0.0,
+  "limits": {
+    "max_images": 45,
+    "max_cost_usd": 2.5,
+    "max_retries": 2
+  },
+  "already_used": {
+    "images": 40,
+    "estimated_usd": 2.216
+  }
+}

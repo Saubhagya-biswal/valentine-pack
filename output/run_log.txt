@@ -1,0 +1,39 @@
+Resolved 63 packages in 17ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 73ms
+ + pdfrw==0.4
+Settings files read: D:\my_automation_projects\valentine-pack\.env
+Gemini key:         found
+Picture model:      gemini-nano-banana-2.1 2K
+Text model:         gemini-3.1-flash-lite
+Limits:             5 pictures, 1.00 USD, 2 retries
+Demo mode:          True
+Pictures still needed: 5   Model: gemini-nano-banana-2.1 (2K)
+Estimated cost: 0.277 USD   Limits: 5 pictures, 1.00 USD
+Already used:   0 pictures, about 0 USD
+  [1/5] card 01: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_01_0aae27a3bebf.png
+  [2/5] card 07: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_07_fc415d5e79a3.png
+  [3/5] card 13: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_13_61b5b02bea44.png
+  [4/5] card 22: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_22_9ae9dc254013.png
+  [5/5] card 27: asking gemini-nano-banana-2.1 ...
+      saved assets/generated/card_27_cbda299198fa.png
+  drew 01_dinosaur_maze.png
+  drew 02_space_decoder.png
+  drew 03_pizza_difference.png
+  drew 04_shark_wordsearch.png
+  drew 05_detective_hidden_objects.png
+  made Mission_Valentine_Demo_US_Letter.pdf
+  made Mission_Valentine_Demo_A4.pdf
+  made Mission_Valentine_5_Card_Preview.pdf
+  made Mission_Valentine_Demo_Answers.pdf
+  made Mission_Valentine_Contact_Sheet.png
+CHECKS PASSED (computer checks only - please also print one page on a real printer)
+  made Claude_vs_Gemini.png in D:\my_automation_projects\valentine-pack\output\demo
+Your files are in: D:\my_automation_projects\valentine-pack\output\demo
+FINISHED

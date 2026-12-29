@@ -1,0 +1,1582 @@
+{
+ "greeting": "HAPPY VALENTINE'S DAY!",
+ "cards": [
+  {
+   "id": "01",
+   "type": "maze",
+   "theme": "jungle",
+   "name": "Baby Dinosaur",
+   "headline": [
+    "You're",
+    "Dino-Mite!"
+   ],
+   "instruction": "Help Dino find the egg!",
+   "puzzle": {
+    "cols": 8,
+    "rows": 6,
+    "seed": 26,
+    "goal": "egg",
+    "hedge": "#1FCB83",
+    "edge": "#065C3E",
+    "flip": false
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An adorable original baby green dinosaur with small orange spikes and tiny feet, a jungle explorer",
+    "expression": "Big sparkling friendly eyes, huge excited open smile, rosy cheeks",
+    "pose": "Standing, one arm waving high, ready to start an adventure",
+    "costume": "A small yellow explorer backpack with a blue rolled mat",
+    "palette": "Mint green, sunshine yellow, bright orange, turquoise",
+    "composition": "One full-body character, centred, filling the frame, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "02",
+   "type": "maze",
+   "theme": "space",
+   "name": "Little Astronaut",
+   "headline": [
+    "You're Out of",
+    "This World!"
+   ],
+   "instruction": "Help me reach the planet!",
+   "puzzle": {
+    "cols": 8,
+    "rows": 6,
+    "seed": 111,
+    "goal": "planet",
+    "hedge": "#8F6BFF",
+    "edge": "#2B1284",
+    "flip": true
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original cute little girl astronaut with curly dark hair, warm brown skin",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Floating and pointing forward excitedly",
+    "costume": "White space suit with purple and orange stripes, round clear helmet with the face fully visible, small jet pack",
+    "palette": "White, purple, orange, sunshine yellow",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "03",
+   "type": "maze",
+   "theme": "ocean",
+   "name": "Happy Penguin",
+   "headline": [
+    "You're a",
+    "Cool Friend!"
+   ],
+   "instruction": "Help Penguin find the igloo!",
+   "puzzle": {
+    "cols": 8,
+    "rows": 6,
+    "seed": 150,
+    "goal": "igloo",
+    "hedge": "#6CCBFF",
+    "edge": "#0B4A8F",
+    "flip": false,
+    "art_width": 92
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original chubby baby penguin",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Sliding forward with wings spread wide in delight",
+    "costume": "Bright red and yellow striped scarf and a coral bobble hat",
+    "palette": "Navy blue, white, coral red, sunshine yellow, orange beak",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "04",
+   "type": "maze",
+   "theme": "sunset",
+   "name": "Friendly Robot",
+   "headline": [
+    "You're an",
+    "Awesome Buddy!"
+   ],
+   "instruction": "Help Robot find the charger!",
+   "puzzle": {
+    "cols": 8,
+    "rows": 6,
+    "seed": 201,
+    "goal": "charger",
+    "hedge": "#FFB02E",
+    "edge": "#7A3A00",
+    "flip": true
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original friendly round robot",
+    "expression": "Big glowing round friendly eyes and a wide smile",
+    "pose": "Waving one arm, walking forward",
+    "costume": "Turquoise metal body, yellow buttons, coral antenna, rounded boots",
+    "palette": "Turquoise, sunshine yellow, coral, light grey",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "05",
+   "type": "maze",
+   "theme": "grape",
+   "name": "Cartoon Rocket",
+   "headline": [
+    "Our Friendship",
+    "Rocks!"
+   ],
+   "instruction": "Help Rocket reach the moon!",
+   "puzzle": {
+    "cols": 8,
+    "rows": 6,
+    "seed": 250,
+    "goal": "moon",
+    "hedge": "#FF7BB0",
+    "edge": "#7A0F47",
+    "flip": false
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original cheerful cartoon rocket with a face and tiny arms",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Flying upward at a slight tilt, arms raised, small friendly flame below",
+    "costume": "Red nose cone, blue fins, one round window under the face",
+    "palette": "Bright red, white, ocean blue, yellow flame",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "06",
+   "type": "maze",
+   "theme": "lime",
+   "name": "Pirate Puppy",
+   "headline": [
+    "You're a",
+    "Treasure!"
+   ],
+   "instruction": "Help Puppy find the treasure!",
+   "puzzle": {
+    "cols": 8,
+    "rows": 6,
+    "seed": 302,
+    "goal": "chest",
+    "hedge": "#FFD23F",
+    "edge": "#7A4A00",
+    "flip": true
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original playful pirate puppy with floppy ears",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Standing proudly, looking through a small brass telescope held in one paw",
+    "costume": "Navy pirate hat with a plain paw print, red striped shirt, yellow belt, no weapons",
+    "palette": "Golden brown, navy, red, white, sunshine yellow",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "skulls, swords, weapons"
+   }
+  },
+  {
+   "id": "07",
+   "type": "decoder",
+   "theme": "space",
+   "name": "Space Explorer",
+   "headline": [
+    "You're a",
+    "Stellar Friend!"
+   ],
+   "instruction": "Crack the secret space code!",
+   "puzzle": {
+    "answer": "FRIEND",
+    "decoys": "AS",
+    "seed": 5,
+    "symbols": [
+     "star",
+     "moon",
+     "rocket",
+     "planet",
+     "sun",
+     "comet",
+     "ufo",
+     "bolt"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original cute child astronaut floating beside a small ringed orange planet with a playful little green alien friend sitting on it",
+    "expression": "Both laughing with big sparkling eyes",
+    "pose": "Astronaut floating at a slight tilt and waving, alien waving back",
+    "costume": "White space suit with bright blue stripe, coral boots, yellow gloves, round helmet with the face clearly visible",
+    "palette": "White, ocean blue, coral, sunshine yellow, lavender, lime green",
+    "composition": "Wide group, characters close together, complete silhouettes, nothing cropped",
+    "background": "Plain pure white, no sky, no floor, no shadow"
+   }
+  },
+  {
+   "id": "08",
+   "type": "decoder",
+   "theme": "lime",
+   "name": "Cute Alien",
+   "headline": [
+    "You're",
+    "Amazing!"
+   ],
+   "instruction": "Crack the alien code!",
+   "puzzle": {
+    "answer": "AWESOME",
+    "decoys": "RT",
+    "seed": 8,
+    "symbols": [
+     "ufo",
+     "planet",
+     "comet",
+     "gem",
+     "moon",
+     "bolt",
+     "rocket",
+     "sun"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original cute round purple alien with three small antennae riding inside a tiny open flying saucer",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Waving both arms from the saucer",
+    "costume": "Turquoise saucer with yellow lights",
+    "palette": "Purple, turquoise, sunshine yellow, lime green",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "sticker border, cut line, outer contour line around the picture, white halo"
+   }
+  },
+  {
+   "id": "09",
+   "type": "decoder",
+   "theme": "grape",
+   "name": "Magical Wizard",
+   "headline": [
+    "You're",
+    "Magical!"
+   ],
+   "instruction": "Crack the wizard's code!",
+   "puzzle": {
+    "answer": "KINDNESS",
+    "decoys": "LO",
+    "seed": 3,
+    "symbols": [
+     "crown",
+     "key",
+     "gem",
+     "moon",
+     "star",
+     "mushroom",
+     "drop",
+     "bolt"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original cheerful young girl wizard with two long curly orange braids and freckles, and a tiny round green frog friend",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Making colourful swirling sparkles in the air with one hand, frog sitting beside her",
+    "costume": "Bright turquoise robe and floppy pointed hat with plain yellow dots, pink boots",
+    "palette": "Turquoise, sunshine yellow, bright orange, pink, lime green",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "glasses, scarf, owl, black hair, lightning marks, school crests, sticker border, cut line, outer contour line around the picture, white halo"
+   }
+  },
+  {
+   "id": "10",
+   "type": "decoder",
+   "theme": "jungle",
+   "name": "Smiling Bee",
+   "headline": [
+    "You're",
+    "Bee-rilliant!"
+   ],
+   "instruction": "Crack the buzzing code!",
+   "puzzle": {
+    "answer": "HAPPY",
+    "decoys": "ELSN",
+    "seed": 6,
+    "symbols": [
+     "flower",
+     "leaf",
+     "cloud",
+     "sun",
+     "drop",
+     "mushroom",
+     "paw",
+     "hexagon"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original round smiling bumblebee",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Flying and carrying a small overflowing honey pot",
+    "costume": "Tiny red bow tie, see-through light blue wings with dark outline",
+    "palette": "Sunshine yellow, dark brown, light blue, red, orange",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "11",
+   "type": "decoder",
+   "theme": "detective",
+   "name": "Panda Scientist",
+   "headline": [
+    "You're",
+    "Super Smart!"
+   ],
+   "instruction": "Crack the lab code!",
+   "puzzle": {
+    "answer": "TEAMWORK",
+    "decoys": "",
+    "seed": 9,
+    "symbols": [
+     "bulb",
+     "drop",
+     "bolt",
+     "leaf",
+     "gem",
+     "pencil",
+     "key",
+     "hexagon"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original cute panda scientist",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Holding up a round flask of bubbling bright green liquid, a rack of colourful test tubes beside",
+    "costume": "White lab coat, big round yellow goggles on the forehead",
+    "palette": "Black, white, lime green, purple, sunshine yellow",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "12",
+   "type": "decoder",
+   "theme": "sunset",
+   "name": "Ninja Kitten",
+   "headline": [
+    "You're",
+    "Ninja-Tastic!"
+   ],
+   "instruction": "Crack the ninja code!",
+   "puzzle": {
+    "answer": "YOU ROCK",
+    "decoys": "AT",
+    "seed": 4,
+    "symbols": [
+     "paw",
+     "leaf",
+     "moon",
+     "cloud",
+     "flower",
+     "star",
+     "sun",
+     "bolt"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original playful ninja kitten",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Leaping sideways in a fun jump kick with paws open",
+    "costume": "Bright blue ninja outfit with a red headband, face fully visible, no weapons",
+    "palette": "Orange tabby fur, bright blue, red, cream",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "weapons, swords, sticker border, cut line, outer contour line around the picture, white halo"
+   }
+  },
+  {
+   "id": "13",
+   "type": "difference",
+   "theme": "pizza",
+   "name": "Funny Pizza",
+   "headline": [
+    "You're One in a",
+    "Pizza Million!"
+   ],
+   "instruction": "Can you find all 4 differences?",
+   "puzzle": {
+    "count": 4,
+    "scene": "party",
+    "props": [
+     {
+      "kind": "bunting",
+      "x": 62,
+      "y": 10,
+      "r": 10,
+      "a": "same",
+      "b": "same"
+     },
+     {
+      "kind": "icon",
+      "x": 19,
+      "y": 38,
+      "r": 11,
+      "a": "star",
+      "b": null
+     },
+     {
+      "kind": "balloon",
+      "x": 104,
+      "y": 42,
+      "r": 15,
+      "a": "#FF5A5F",
+      "b": null,
+      "spot": 22
+     },
+     {
+      "kind": "cup",
+      "x": 20,
+      "y": 159,
+      "r": 20,
+      "a": "straw",
+      "b": "plain"
+     },
+     {
+      "kind": "mushroom",
+      "x": 105,
+      "y": 164,
+      "r": 12,
+      "a": "#FF5A5F",
+      "b": null
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:5",
+    "mode": "cutout",
+    "clear": {
+     "card_13_61b5b02bea44": [
+      [
+       0.741,
+       0.51
+      ]
+     ]
+    },
+    "character": "An adorable original smiling pizza slice character with colourful toppings",
+    "expression": "Big sparkling eyes, laughing open smile, rosy cheeks",
+    "pose": "Full body, one hand waving, one hand on hip, legs apart",
+    "costume": "Bright blue sneakers with white laces, white cartoon gloves",
+    "palette": "Golden yellow, coral, red, green, bright blue",
+    "composition": "One full-body character, centred, complete silhouette, nothing cropped, nothing else in the picture",
+    "background": "Plain pure white, no floor, no shadow"
+   }
+  },
+  {
+   "id": "14",
+   "type": "difference",
+   "theme": "berry",
+   "name": "Happy Cupcake",
+   "headline": [
+    "You're a",
+    "Sweet Friend!"
+   ],
+   "instruction": "Can you find all 4 differences?",
+   "puzzle": {
+    "count": 4,
+    "scene": "party",
+    "props": [
+     {
+      "kind": "bunting",
+      "x": 62,
+      "y": 10,
+      "r": 10,
+      "a": "same",
+      "b": "same"
+     },
+     {
+      "kind": "icon",
+      "x": 20,
+      "y": 42,
+      "r": 12,
+      "a": "flower",
+      "b": "sun"
+     },
+     {
+      "kind": "icon",
+      "x": 104,
+      "y": 42,
+      "r": 12,
+      "a": "cloud",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 19,
+      "y": 166,
+      "r": 12,
+      "a": "gift",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 105,
+      "y": 166,
+      "r": 12,
+      "a": "mushroom",
+      "b": "crown"
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:5",
+    "mode": "cutout",
+    "character": "An original happy cupcake character with swirly turquoise frosting and rainbow sprinkles",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Dancing with both arms up",
+    "costume": "Pink and white striped paper case, yellow boots, one cherry on top",
+    "palette": "Turquoise, pink, sunshine yellow, cherry red",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "15",
+   "type": "difference",
+   "theme": "jungle",
+   "name": "Cartoon Monkey",
+   "headline": [
+    "You're Bananas",
+    "in the Best Way!"
+   ],
+   "instruction": "Can you find all 5 differences?",
+   "puzzle": {
+    "count": 5,
+    "scene": "grass",
+    "props": [
+     {
+      "kind": "icon",
+      "x": 19,
+      "y": 24,
+      "r": 12,
+      "a": "sun",
+      "b": "moon"
+     },
+     {
+      "kind": "icon",
+      "x": 104,
+      "y": 26,
+      "r": 12,
+      "a": "cloud",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 18,
+      "y": 98,
+      "r": 11,
+      "a": "leaf",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 19,
+      "y": 164,
+      "r": 12,
+      "a": "flower",
+      "b": "mushroom"
+     },
+     {
+      "kind": "icon",
+      "x": 105,
+      "y": 164,
+      "r": 12,
+      "a": "paw",
+      "b": null
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:5",
+    "mode": "cutout",
+    "character": "An original cheeky brown monkey with a curly tail",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Juggling three bananas",
+    "costume": "Red shorts and a small green cap",
+    "palette": "Warm brown, sunshine yellow, red, green, cream",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "16",
+   "type": "difference",
+   "theme": "space",
+   "name": "Space Explorer",
+   "headline": [
+    "You're a",
+    "Superstar!"
+   ],
+   "instruction": "Can you find all 5 differences?",
+   "puzzle": {
+    "count": 5,
+    "scene": "night",
+    "props": [
+     {
+      "kind": "icon",
+      "x": 20,
+      "y": 26,
+      "r": 12,
+      "a": "planet",
+      "b": "moon"
+     },
+     {
+      "kind": "icon",
+      "x": 103,
+      "y": 26,
+      "r": 12,
+      "a": "comet",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 18,
+      "y": 96,
+      "r": 10,
+      "a": "star",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 19,
+      "y": 164,
+      "r": 12,
+      "a": "ufo",
+      "b": "rocket"
+     },
+     {
+      "kind": "icon",
+      "x": 105,
+      "y": 164,
+      "r": 12,
+      "a": "gem",
+      "b": null
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:5",
+    "mode": "cutout",
+    "character": "An original cute fox space explorer",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Standing on tiptoe and planting a plain orange flag",
+    "costume": "Orange fur, light blue space suit with coral boots, helmet held under one arm",
+    "palette": "Orange, light blue, coral, white, sunshine yellow",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "17",
+   "type": "difference",
+   "theme": "ocean",
+   "name": "Ice Cream Cone",
+   "headline": [
+    "You're",
+    "the Coolest!"
+   ],
+   "instruction": "Can you find all 4 differences?",
+   "puzzle": {
+    "count": 4,
+    "scene": "beach",
+    "props": [
+     {
+      "kind": "icon",
+      "x": 20,
+      "y": 28,
+      "r": 13,
+      "a": "sun",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 103,
+      "y": 30,
+      "r": 12,
+      "a": "cloud",
+      "b": "kite"
+     },
+     {
+      "kind": "icon",
+      "x": 19,
+      "y": 164,
+      "r": 12,
+      "a": "shell",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 105,
+      "y": 164,
+      "r": 12,
+      "a": "flower",
+      "b": "shell"
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:5",
+    "mode": "cutout",
+    "character": "An original smiling ice cream cone character with three scoops, strawberry, mint and lemon",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "One hand on hip and one hand giving a thumbs up",
+    "costume": "Cool blue sunglasses pushed up on top, white gloves, green sneakers",
+    "palette": "Pink, mint green, lemon yellow, golden cone, bright blue",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "18",
+   "type": "difference",
+   "theme": "lime",
+   "name": "Baby Dragon",
+   "headline": [
+    "You're",
+    "Fantastic!"
+   ],
+   "instruction": "Can you find all 5 differences?",
+   "puzzle": {
+    "count": 5,
+    "scene": "grass",
+    "props": [
+     {
+      "kind": "icon",
+      "x": 20,
+      "y": 26,
+      "r": 12,
+      "a": "cloud",
+      "b": "sun"
+     },
+     {
+      "kind": "icon",
+      "x": 103,
+      "y": 26,
+      "r": 12,
+      "a": "kite",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 107,
+      "y": 68,
+      "r": 10,
+      "a": "gem",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 19,
+      "y": 164,
+      "r": 12,
+      "a": "mushroom",
+      "b": null
+     },
+     {
+      "kind": "icon",
+      "x": 105,
+      "y": 164,
+      "r": 12,
+      "a": "crown",
+      "b": "flower"
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:5",
+    "mode": "cutout",
+    "character": "An original chubby sky blue baby dragon with small wings",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Sitting up and blowing a small ring of colourful bubbles",
+    "costume": "Sky blue scales, soft pink belly, coral pink wings, tiny white rounded horns, a small green bow tie",
+    "palette": "Sky blue, pink, coral, white, green",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "fire, purple, sticker border, cut line, outer contour line around the picture, white halo"
+   }
+  },
+  {
+   "id": "19",
+   "type": "wordsearch",
+   "theme": "sunset",
+   "name": "Friendly Puppy",
+   "headline": [
+    "You're Paw-some!"
+   ],
+   "instruction": "Find the 3 puppy words!",
+   "puzzle": {
+    "words": [
+     "DOG",
+     "FUN",
+     "PAL"
+    ],
+    "size": 6,
+    "seed": 208,
+    "icons": [
+     "paw",
+     "flower",
+     "cloud"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original fluffy golden puppy",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Running and playing with a big red ball",
+    "costume": "Turquoise collar with a plain round yellow tag",
+    "palette": "Golden, cream, bright red, turquoise",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "20",
+   "type": "wordsearch",
+   "theme": "berry",
+   "name": "Rainbow Unicorn",
+   "headline": [
+    "You Make",
+    "School Magical!"
+   ],
+   "instruction": "Find the 3 magic words!",
+   "puzzle": {
+    "words": [
+     "STAR",
+     "FUN",
+     "KIND"
+    ],
+    "size": 6,
+    "seed": 207,
+    "icons": [
+     "star",
+     "cloud",
+     "gem"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original small chubby unicorn with a rainbow mane and tail",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Prancing sideways",
+    "costume": "Small purple school backpack, golden horn",
+    "palette": "White, rainbow colours, purple, gold",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "21",
+   "type": "wordsearch",
+   "theme": "detective",
+   "name": "Soccer Player",
+   "headline": [
+    "You're a Great",
+    "Teammate!"
+   ],
+   "instruction": "Find the 3 soccer words!",
+   "puzzle": {
+    "words": [
+     "GOAL",
+     "TEAM",
+     "WIN"
+    ],
+    "size": 6,
+    "seed": 218,
+    "icons": [
+     "star",
+     "bolt",
+     "crown"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original cheerful girl soccer player with a ponytail, light brown skin",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Kicking a black and white soccer ball",
+    "costume": "Plain orange shirt, navy shorts, yellow socks, no numbers, no logos",
+    "palette": "Orange, navy, sunshine yellow, white",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   },
+   "a4": {
+    "instruction": "Find the 3 football words!"
+   }
+  },
+  {
+   "id": "22",
+   "type": "wordsearch",
+   "theme": "ocean",
+   "name": "Smiling Shark",
+   "headline": [
+    "You're Fin-tastic!"
+   ],
+   "instruction": "Find the 3 ocean words!",
+   "puzzle": {
+    "words": [
+     "SEA",
+     "FISH",
+     "WAVE"
+    ],
+    "size": 6,
+    "seed": 26,
+    "icons": [
+     "drop",
+     "shell",
+     "leaf"
+    ],
+    "sea": true
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An adorable original chubby blue baby shark with two tiny friendly fish",
+    "expression": "Big sparkling eyes, happy open smile with small rounded teeth",
+    "pose": "Swimming sideways, one fin waving",
+    "costume": "Small yellow swimming goggles with a coral strap",
+    "palette": "Bright sky blue, white belly, sunshine yellow, coral, purple",
+    "composition": "Wide side view, complete silhouette, fish close to the shark, nothing cropped",
+    "background": "Plain pure white, no water, no floor, no shadow"
+   }
+  },
+  {
+   "id": "23",
+   "type": "wordsearch",
+   "theme": "grape",
+   "name": "Little Artist",
+   "headline": [
+    "You Color My Day!"
+   ],
+   "instruction": "Find the 3 art words!",
+   "puzzle": {
+    "words": [
+     "ART",
+     "RED",
+     "BLUE"
+    ],
+    "size": 6,
+    "seed": 232,
+    "icons": [
+     "pencil",
+     "drop",
+     "flower"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original cheerful little boy artist with messy black hair, tan skin",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Holding a big paintbrush up and a paint palette, a rainbow swoosh of paint behind him",
+    "costume": "Yellow apron with paint splashes, blue beret",
+    "palette": "Sunshine yellow, bright blue, red, green, purple",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   },
+   "a4": {
+    "headline": [
+     "You Colour My Day!"
+    ]
+   }
+  },
+  {
+   "id": "24",
+   "type": "wordsearch",
+   "theme": "lime",
+   "name": "Cartoon Frog",
+   "headline": [
+    "You're Toad-ally",
+    "Awesome!"
+   ],
+   "instruction": "Find the 3 froggy words!",
+   "puzzle": {
+    "words": [
+     "JUMP",
+     "FUN",
+     "POND"
+    ],
+    "size": 6,
+    "seed": 242,
+    "icons": [
+     "leaf",
+     "drop",
+     "mushroom"
+    ]
+   },
+   "art": {
+    "aspect": "3:2",
+    "mode": "cutout",
+    "character": "An original happy green frog",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Jumping high over a lily pad with arms stretched out",
+    "costume": "Small red bow tie",
+    "palette": "Bright green, lime belly, red, pink water lily",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "25",
+   "type": "hidden",
+   "theme": "jungle",
+   "name": "Jungle Explorer",
+   "headline": [
+    "You're Wildly",
+    "Awesome!"
+   ],
+   "instruction": "Can you find all 5 bananas?",
+   "puzzle": {
+    "target": "banana",
+    "count": 5,
+    "objects": [
+     {
+      "x": 0.115,
+      "y": 0.17,
+      "r": 7.4,
+      "rot": -14
+     },
+     {
+      "x": 0.27,
+      "y": 0.38,
+      "r": 7.4,
+      "rot": 12
+     },
+     {
+      "x": 0.655,
+      "y": 0.215,
+      "r": 7.4,
+      "rot": 20
+     },
+     {
+      "x": 0.77,
+      "y": 0.5,
+      "r": 7.4,
+      "rot": -10
+     },
+     {
+      "x": 0.3,
+      "y": 0.79,
+      "r": 7.4,
+      "rot": 6
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:3",
+    "mode": "scene",
+    "character": "An original cheerful child jungle explorer with dark brown skin and curly hair",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Walking and looking through binoculars",
+    "costume": "Khaki explorer hat and shirt, red neckerchief, green backpack",
+    "palette": "Rich greens, turquoise, coral, brown, purple flowers",
+    "composition": "Full scene edge to edge, character in the lower centre taking about one third of the width, clear uncluttered objects all around",
+    "background": "Friendly jungle with big leaves, tree trunks, rope bridge, small waterfall, purple and pink flowers, a sleepy blue parrot",
+    "also_never": "bananas, any yellow fruit, monkeys, yellow crescent shapes"
+   }
+  },
+  {
+   "id": "26",
+   "type": "hidden",
+   "theme": "ocean",
+   "name": "Ocean Octopus",
+   "headline": [
+    "High Eight,",
+    "Friend!"
+   ],
+   "instruction": "Can you find all 5 seashells?",
+   "puzzle": {
+    "target": "shell",
+    "count": 5,
+    "objects": [
+     {
+      "x": 0.075,
+      "y": 0.33,
+      "r": 7.4,
+      "rot": -14
+     },
+     {
+      "x": 0.27,
+      "y": 0.92,
+      "r": 7.4,
+      "rot": 12
+     },
+     {
+      "x": 0.775,
+      "y": 0.745,
+      "r": 7.4,
+      "rot": 20
+     },
+     {
+      "x": 0.62,
+      "y": 0.93,
+      "r": 7.4,
+      "rot": -10
+     },
+     {
+      "x": 0.925,
+      "y": 0.37,
+      "r": 7.4,
+      "rot": 6
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:3",
+    "mode": "scene",
+    "character": "An original smiling orange octopus",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Waving with several arms",
+    "costume": "Small sailor cap",
+    "palette": "Turquoise, deep blue, orange, purple, green",
+    "composition": "Full scene edge to edge, character in the lower centre taking about one third of the width, clear uncluttered objects all around",
+    "background": "Sunny underwater scene with coral, seaweed, round rocks, a small sunken wooden boat, bubbles, two tiny fish, sandy floor",
+    "also_never": "seashells, shells, clams, starfish, snails, spiral shapes"
+   }
+  },
+  {
+   "id": "27",
+   "type": "hidden",
+   "theme": "detective",
+   "name": "Detective Puppy",
+   "headline": [
+    "You're a",
+    "Super Sleuth!"
+   ],
+   "instruction": "Can you find all 5 hidden stars?",
+   "puzzle": {
+    "target": "star",
+    "count": 5,
+    "objects": [
+     {
+      "x": 0.075,
+      "y": 0.8,
+      "r": 6.8,
+      "rot": -12
+     },
+     {
+      "x": 0.3,
+      "y": 0.435,
+      "r": 6.8,
+      "rot": 14
+     },
+     {
+      "x": 0.6,
+      "y": 0.165,
+      "r": 6.8,
+      "rot": -8
+     },
+     {
+      "x": 0.905,
+      "y": 0.565,
+      "r": 6.8,
+      "rot": 18
+     },
+     {
+      "x": 0.79,
+      "y": 0.775,
+      "r": 6.8,
+      "rot": 6
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:3",
+    "mode": "scene",
+    "character": "An adorable original detective puppy investigating a colourful classroom",
+    "expression": "Curious, big sparkling eyes, happy smile",
+    "pose": "Sitting on a round rug, holding a big magnifying glass",
+    "costume": "Small blue detective cap and a coral scarf",
+    "palette": "Mint green walls, warm wood, sunshine yellow, navy, coral, purple",
+    "composition": "Full scene edge to edge, puppy in the lower centre, clear uncluttered objects all around",
+    "background": "Classroom with window, chalkboard with simple doodles, bookshelf, desk with pencils and apple, school bag, building blocks",
+    "also_never": "stars, star shapes, star decorations, gold objects"
+   }
+  },
+  {
+   "id": "28",
+   "type": "hidden",
+   "theme": "sunset",
+   "name": "Busy Squirrel",
+   "headline": [
+    "We Make a",
+    "Great Team!"
+   ],
+   "instruction": "Can you find all 5 acorns?",
+   "puzzle": {
+    "target": "acorn",
+    "count": 5,
+    "objects": [
+     {
+      "x": 0.165,
+      "y": 0.33,
+      "r": 7.4,
+      "rot": -14
+     },
+     {
+      "x": 0.045,
+      "y": 0.7,
+      "r": 7.4,
+      "rot": 12
+     },
+     {
+      "x": 0.6,
+      "y": 0.93,
+      "r": 7.4,
+      "rot": 20
+     },
+     {
+      "x": 0.87,
+      "y": 0.44,
+      "r": 7.4,
+      "rot": -10
+     },
+     {
+      "x": 0.29,
+      "y": 0.53,
+      "r": 7.4,
+      "rot": 6
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:3",
+    "mode": "scene",
+    "character": "An original busy red squirrel with a big fluffy tail",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Pushing a small wooden wheelbarrow full of colourful leaves",
+    "costume": "Blue dungarees and a green cap",
+    "palette": "Autumn orange, red, green, sky blue, purple",
+    "composition": "Full scene edge to edge, character in the lower centre taking about one third of the width, clear uncluttered objects all around",
+    "background": "Autumn park with a big tree, treehouse, wooden fence, mushrooms, flowers, park bench and pond",
+    "also_never": "acorns, nuts, pine cones, eggs, brown round objects"
+   }
+  },
+  {
+   "id": "29",
+   "type": "hidden",
+   "theme": "berry",
+   "name": "Baker Bear",
+   "headline": [
+    "You Make",
+    "Life Sweeter!"
+   ],
+   "instruction": "Can you find all 5 cookies?",
+   "puzzle": {
+    "target": "cookie",
+    "count": 5,
+    "objects": [
+     {
+      "x": 0.115,
+      "y": 0.215,
+      "r": 7.4,
+      "rot": -14
+     },
+     {
+      "x": 0.575,
+      "y": 0.345,
+      "r": 7.4,
+      "rot": 12
+     },
+     {
+      "x": 0.7,
+      "y": 0.555,
+      "r": 7.4,
+      "rot": 20
+     },
+     {
+      "x": 0.945,
+      "y": 0.875,
+      "r": 7.4,
+      "rot": -10
+     },
+     {
+      "x": 0.155,
+      "y": 0.64,
+      "r": 7.4,
+      "rot": 6
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:3",
+    "mode": "scene",
+    "character": "An original cuddly brown baker bear",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Stirring a big mixing bowl",
+    "costume": "White chef hat, turquoise apron",
+    "palette": "Mint, pink, turquoise, cream, red",
+    "composition": "Full scene edge to edge, character in the lower centre taking about one third of the width, clear uncluttered objects all around",
+    "background": "Cosy bright bakery kitchen with shelves of jars, oven, window, plain layered cake, milk bottle, fruit bowl, checked floor",
+    "also_never": "cookies, biscuits, round brown food, crackers, doughnuts"
+   },
+   "a4": {
+    "instruction": "Can you find all 5 biscuits?"
+   }
+  },
+  {
+   "id": "30",
+   "type": "hidden",
+   "theme": "grape",
+   "name": "Little Magician",
+   "headline": [
+    "You're Simply",
+    "Amazing!"
+   ],
+   "instruction": "Can you find all 5 magic wands?",
+   "puzzle": {
+    "target": "wand",
+    "count": 5,
+    "objects": [
+     {
+      "x": 0.12,
+      "y": 0.88,
+      "r": 7.4,
+      "rot": -14
+     },
+     {
+      "x": 0.17,
+      "y": 0.17,
+      "r": 7.4,
+      "rot": 12
+     },
+     {
+      "x": 0.79,
+      "y": 0.46,
+      "r": 7.4,
+      "rot": 20
+     },
+     {
+      "x": 0.865,
+      "y": 0.9,
+      "r": 7.4,
+      "rot": -10
+     },
+     {
+      "x": 0.4,
+      "y": 0.93,
+      "r": 7.4,
+      "rot": 6
+     }
+    ]
+   },
+   "art": {
+    "aspect": "4:3",
+    "mode": "scene",
+    "character": "An original cheerful child magician with light skin and red hair, with a white rabbit friend",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Pulling colourful scarves out of a top hat",
+    "costume": "Purple cape, red bow tie, black top hat",
+    "palette": "Royal purple, red, gold, turquoise",
+    "composition": "Full scene edge to edge, character in the lower centre taking about one third of the width, clear uncluttered objects all around",
+    "background": "Small theatre stage with red curtains, wooden trunk, round table with a playing ball, potted plant, floating balloons",
+    "also_never": "magic wands, sticks, batons, canes, pencils, stars"
+   }
+  },
+  {
+   "id": "31",
+   "type": "riddle",
+   "theme": "berry",
+   "name": "Musical Rabbit",
+   "headline": [
+    "You Rock, Buddy!"
+   ],
+   "instruction": "What am I?",
+   "puzzle": {
+    "riddle": [
+     "I wear black and white all day.",
+     "Press my keys and hear me play!"
+    ],
+    "answer": "PIANO"
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original cool rabbit musician",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Dancing and singing into a microphone, one paw in the air",
+    "costume": "Orange jacket, turquoise headphones, yellow sneakers",
+    "palette": "Light grey, orange, turquoise, sunshine yellow, pink",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "piano, keyboard"
+   }
+  },
+  {
+   "id": "32",
+   "type": "riddle",
+   "theme": "jungle",
+   "name": "School Owl",
+   "headline": [
+    "You're a",
+    "Wise Friend!"
+   ],
+   "instruction": "What am I?",
+   "puzzle": {
+    "riddle": [
+     "I have a spine but not one bone.",
+     "Open me up, you're never alone!"
+    ],
+    "answer": "BOOK"
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original wise little owl",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Standing on a small wooden stool, one wing pointing up",
+    "costume": "Round red glasses, blue graduation cap, small green satchel",
+    "palette": "Warm brown, turquoise, red, blue, cream",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "books, open pages"
+   }
+  },
+  {
+   "id": "33",
+   "type": "riddle",
+   "theme": "ocean",
+   "name": "Happy Snowman",
+   "headline": [
+    "Stay Cool, Friend!"
+   ],
+   "instruction": "What am I?",
+   "puzzle": {
+    "riddle": [
+     "I fall from the sky but never get hurt.",
+     "I cover the ground like a soft white shirt!"
+    ],
+    "answer": "SNOW"
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original jolly round snowman",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Arms wide open for a hello",
+    "costume": "Purple top hat, orange scarf, colourful round buttons, green mittens",
+    "palette": "White with light blue shading, purple, orange, green",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "34",
+   "type": "riddle",
+   "theme": "pizza",
+   "name": "Little Chef",
+   "headline": [
+    "We're a Great Mix!"
+   ],
+   "instruction": "What am I?",
+   "puzzle": {
+    "riddle": [
+     "I have a shell but I'm not from the sea.",
+     "Crack me open and cook with me!"
+    ],
+    "answer": "EGG"
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original cheerful little girl chef with black braids, brown skin",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Holding a big wooden spoon and a turquoise mixing bowl",
+    "costume": "Tall white chef hat, red neckerchief, white jacket with yellow buttons",
+    "palette": "White, turquoise, red, sunshine yellow",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "eggs"
+   }
+  },
+  {
+   "id": "35",
+   "type": "riddle",
+   "theme": "lime",
+   "name": "Smiling Elephant",
+   "headline": [
+    "You Make a",
+    "Big Difference!"
+   ],
+   "instruction": "What am I?",
+   "puzzle": {
+    "riddle": [
+     "My nose is so long, it can pick up a snack.",
+     "My ears are like fans that flap front to back!"
+    ],
+    "answer": "ELEPHANT"
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original smiling baby elephant playing hide and seek",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Peeking out from behind one big green leafy bush, waving its trunk",
+    "costume": "Tiny red bow tie",
+    "palette": "Soft blue grey, pink ears, bright green, red",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery"
+   }
+  },
+  {
+   "id": "36",
+   "type": "riddle",
+   "theme": "space",
+   "name": "Cartoon Superhero",
+   "headline": [
+    "You're My",
+    "Classroom Hero!"
+   ],
+   "instruction": "What am I?",
+   "puzzle": {
+    "riddle": [
+     "I copy your moves when the sun is out.",
+     "I'm dark and I'm flat and I never shout!"
+    ],
+    "answer": "SHADOW"
+   },
+   "art": {
+    "aspect": "1:1",
+    "mode": "cutout",
+    "character": "An original cheerful child superhero with short black hair, light brown skin",
+    "expression": "Big sparkling friendly eyes, happy open smile, rosy cheeks",
+    "pose": "Standing proudly with hands on hips, cape flying",
+    "costume": "Turquoise suit, orange cape, orange eye mask, plain yellow belt, no emblem",
+    "palette": "Turquoise, orange, sunshine yellow",
+    "composition": "One full-body character group, centred, filling the frame, one unbroken dark outline all around, complete silhouette, nothing cropped",
+    "background": "Plain pure white, no floor, no shadow, no scenery",
+    "also_never": "chest logos, letters, shadows"
+   }
+  }
+ ]
+}
