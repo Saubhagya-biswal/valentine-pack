@@ -14,6 +14,7 @@ from utils.images import prepare
 FINAL = OUTPUT / "final"
 EDITIONS = [("US_Letter", False), ("US_Letter", True), ("A4", False), ("A4", True)]
 LETTERS = ["#FFE02E", "#FFFFFF", "#7DF9FF", "#FFB35C", "#9DFFB8", "#FFA3C4"]
+COPYRIGHT = "\u00a9 2026 DigivantaVibes. For personal use and one classroom. Not for resale."
 SHOP_NOTE = "Need help? Send a message through the shop where you bought this pack."
 
 
@@ -254,9 +255,10 @@ def thanks(g):
             p.circle(70, y + 39 + i * 18, 3, fill=RAINBOW[i], line=NAVY if g.ink else None, lw=.7)
             p.text(t, 80, y + 43 + i * 18, BODY, 11.8, NAVY, box=(80, g.w - 140))
         y += bh + 10 + space
-    g.centre(SHOP_NOTE, g.h - 92, SEMI, 13)
-    g.centre("The puzzles, layout and answers were made by code and checked. The pictures were made with the help of AI tools.", g.h - 72, BODY, 10)
-    g.centre("Fonts: Fredoka and Nunito, SIL Open Font License.", g.h - 57, BODY, 10)
+    g.centre(SHOP_NOTE, g.h - 100, SEMI, 13)
+    g.centre(COPYRIGHT, g.h - 83, SEMI, 11)
+    g.centre("The puzzles, layout and answers were made by code and checked. The pictures were made with the help of AI tools.", g.h - 67, BODY, 10)
+    g.centre("Fonts: Fredoka and Nunito, SIL Open Font License.", g.h - 53, BODY, 10)
 
 
 def answer_page(g, four):
@@ -278,7 +280,7 @@ def build_one(size, ink, manifest, log=print):
     out = FINAL / file_name(size, ink)
     c = Canvas(str(out), pagesize=PAGES[size], pageCompression=1)
     c.setTitle("Mission Valentine - 36 Printable Puzzle Cards" + (" (Ink Saver)" if ink else ""))
-    c.setAuthor("Mission Valentine")
+    c.setAuthor("DigivantaVibes")
     c.setSubject("Printable classroom friendship cards")
 
     def page(fn, *a):

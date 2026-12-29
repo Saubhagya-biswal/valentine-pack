@@ -148,7 +148,7 @@ def main(argv=None):
     a("--art-only", action="store_true", help="with --generate-all: only make the missing pictures")
     a("--redo", metavar="LIST", help="with --generate-all: pay for new pictures of these cards, for example 9,18")
     a("--free-sample", action="store_true", help="free sample PDF (locked until approval)")
-    a("--marketing", action="store_true", help="listing pictures (locked until approval)")
+    a("--marketing", action="store_true", help="listing pictures from the finished product (free)")
     o = ap.parse_args(argv)
     try:
         s = load_settings()
@@ -210,7 +210,13 @@ def main(argv=None):
     if o.free_sample:
         return locked("Free sample")
     if o.marketing:
-        return locked("Marketing material")
+        if not APPROVAL.is_file():
+            return locked("Marketing material")
+        from rendering.marketing_renderer import build_listing_photos
+        from rendering.pin_renderer import build_pins
+        build_listing_photos(manifest)
+        build_pins(manifest)
+        return 0
     if o.ai_review:
         return ai_review(s, cards)
     if o.compare:
